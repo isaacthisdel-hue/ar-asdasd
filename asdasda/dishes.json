@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "restaurant": "asdasd",
+  "branch": "asdasda",
+  "brandName": "asdasd",
+  "logo": null,
+  "theme": "dark-elegant",
+  "socials": {},
+  "reviewUrl": "",
+  "updated": "2026-07-30T16:22:11.421Z",
+  "dishes": [
+    {
+      "slug": "asd-asd-asdasdasd",
+      "name": "asd asd asdasdasd",
+      "label": "asdfga",
+      "order": null
+    }
+  ]
+}
